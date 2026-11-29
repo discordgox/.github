@@ -5,7 +5,7 @@
 			<picture>
 				<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/discordgox/discordgox/main/.github/discordgox-dark.png">
 				<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/discordgox/discordgox/main/.github/discordgox-light.png">
-				<img src="https://raw.githubusercontent.com/discordgox/discordgox/main/.github/discordgox-light.png" width="420" alt="discordgox">
+				<img src="https://raw.githubusercontent.com/discordgox/discordgox/main/.github/discordgox-light.png" width="700" alt="discordgox">
 			</picture>
 		</a>
 	</p>
